@@ -1,0 +1,8 @@
+// Shared build settings for Signalwise. Local, uncommitted overrides go in Config/Local.xcconfig.
+
+// Apple silicon only: the release script refuses Intel code.
+ARCHS = arm64
+ONLY_ACTIVE_ARCH = YES
+
+#include "Version.xcconfig"
+#include? "Local.xcconfig"

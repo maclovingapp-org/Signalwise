@@ -1,0 +1,7211 @@
+{
+  "format" : 1,
+  "frames" : [
+    {
+      "connection" : {
+        "band" : "2.4",
+        "channel" : 6,
+        "countryCode" : "US",
+        "generation" : 6,
+        "interfaceName" : "en0",
+        "isAssociated" : true,
+        "isPoweredOn" : true,
+        "noise" : -90,
+        "rssi" : -78,
+        "security" : "wpa2Personal",
+        "supportsSixGHz" : true,
+        "transmitRate" : 144,
+        "width" : 40
+      },
+      "namesRevealed" : false,
+      "observations" : [
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 160
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -51,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -53,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 116,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 53,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 160
+        }
+      ],
+      "offset" : 0
+    },
+    {
+      "connection" : {
+        "band" : "2.4",
+        "channel" : 6,
+        "countryCode" : "US",
+        "generation" : 6,
+        "interfaceName" : "en0",
+        "isAssociated" : true,
+        "isPoweredOn" : true,
+        "noise" : -90,
+        "rssi" : -77,
+        "security" : "wpa2Personal",
+        "supportsSixGHz" : true,
+        "transmitRate" : 144,
+        "width" : 40
+      },
+      "namesRevealed" : false,
+      "observations" : [
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 160
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -49,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -52,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -52,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 116,
+          "isIBSS" : false,
+          "rssi" : -53,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 53,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 160
+        }
+      ],
+      "offset" : 10
+    },
+    {
+      "connection" : {
+        "band" : "2.4",
+        "channel" : 6,
+        "countryCode" : "US",
+        "generation" : 6,
+        "interfaceName" : "en0",
+        "isAssociated" : true,
+        "isPoweredOn" : true,
+        "noise" : -90,
+        "rssi" : -76,
+        "security" : "wpa2Personal",
+        "supportsSixGHz" : true,
+        "transmitRate" : 144,
+        "width" : 40
+      },
+      "namesRevealed" : false,
+      "observations" : [
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 160
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -48,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -94,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -94,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -52,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 116,
+          "isIBSS" : false,
+          "rssi" : -51,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 53,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 160
+        }
+      ],
+      "offset" : 20
+    },
+    {
+      "connection" : {
+        "band" : "2.4",
+        "channel" : 6,
+        "countryCode" : "US",
+        "generation" : 6,
+        "interfaceName" : "en0",
+        "isAssociated" : true,
+        "isPoweredOn" : true,
+        "noise" : -90,
+        "rssi" : -75,
+        "security" : "wpa2Personal",
+        "supportsSixGHz" : true,
+        "transmitRate" : 144,
+        "width" : 40
+      },
+      "namesRevealed" : false,
+      "observations" : [
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 160
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -50,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -94,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -51,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 116,
+          "isIBSS" : false,
+          "rssi" : -52,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 53,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 160
+        }
+      ],
+      "offset" : 30
+    },
+    {
+      "connection" : {
+        "band" : "2.4",
+        "channel" : 6,
+        "countryCode" : "US",
+        "generation" : 6,
+        "interfaceName" : "en0",
+        "isAssociated" : true,
+        "isPoweredOn" : true,
+        "noise" : -90,
+        "rssi" : -76,
+        "security" : "wpa2Personal",
+        "supportsSixGHz" : true,
+        "transmitRate" : 144,
+        "width" : 40
+      },
+      "namesRevealed" : false,
+      "observations" : [
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 160
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -48,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -91,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -53,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -95,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -71,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -49,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 116,
+          "isIBSS" : false,
+          "rssi" : -53,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 53,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 160
+        }
+      ],
+      "offset" : 40
+    },
+    {
+      "connection" : {
+        "band" : "2.4",
+        "channel" : 6,
+        "countryCode" : "US",
+        "generation" : 6,
+        "interfaceName" : "en0",
+        "isAssociated" : true,
+        "isPoweredOn" : true,
+        "noise" : -90,
+        "rssi" : -76,
+        "security" : "wpa2Personal",
+        "supportsSixGHz" : true,
+        "transmitRate" : 144,
+        "width" : 40
+      },
+      "namesRevealed" : false,
+      "observations" : [
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 160
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -49,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -58,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -90,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -93,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -88,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 13,
+          "isIBSS" : false,
+          "rssi" : -53,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "securityHints" : [
+            "wep"
+          ],
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 6,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 4,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 3,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 2,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 10,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 9,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 1,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 11,
+          "isIBSS" : false,
+          "rssi" : -89,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 8,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "2.4",
+          "beaconInterval" : 100,
+          "channel" : 5,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -80,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -74,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -62,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -53,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -56,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -55,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 161,
+          "isIBSS" : false,
+          "rssi" : -57,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 44,
+          "isIBSS" : false,
+          "rssi" : -59,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -81,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 48,
+          "isIBSS" : false,
+          "rssi" : -70,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -84,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 60,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 100,
+          "isIBSS" : false,
+          "rssi" : -49,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 116,
+          "isIBSS" : false,
+          "rssi" : -52,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -75,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 52,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 160
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -64,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -61,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -60,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 157,
+          "isIBSS" : false,
+          "rssi" : -54,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 40,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 153,
+          "isIBSS" : false,
+          "rssi" : -82,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 132,
+          "isIBSS" : false,
+          "rssi" : -87,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 104,
+          "isIBSS" : false,
+          "rssi" : -76,
+          "width" : 40
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 36,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -66,
+          "width" : 20
+        },
+        {
+          "band" : "5",
+          "beaconInterval" : 100,
+          "channel" : 149,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 20
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -85,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 53,
+          "isIBSS" : false,
+          "rssi" : -65,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 69,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 37,
+          "isIBSS" : false,
+          "rssi" : -78,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -68,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 85,
+          "isIBSS" : false,
+          "rssi" : -72,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -83,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -63,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 21,
+          "isIBSS" : false,
+          "rssi" : -77,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 197,
+          "isIBSS" : false,
+          "rssi" : -86,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -79,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 165,
+          "isIBSS" : false,
+          "rssi" : -69,
+          "width" : 80
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -67,
+          "width" : 160
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 101,
+          "isIBSS" : false,
+          "rssi" : -92,
+          "width" : 320
+        },
+        {
+          "band" : "6",
+          "beaconInterval" : 100,
+          "channel" : 133,
+          "isIBSS" : false,
+          "rssi" : -73,
+          "width" : 160
+        }
+      ],
+      "offset" : 50
+    }
+  ],
+  "name" : "Apartment block, Location off",
+  "recordedAt" : "2026-11-13T16:00:00Z",
+  "source" : "Synthesised to the 802.11 specification (beacons encoded byte for byte) with real IEEE maker prefixes.",
+  "summary" : "The apartment block as macOS reports it without Location permission: channels and signal only."
+}

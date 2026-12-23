@@ -1,0 +1,10 @@
+// Signalwise version. Set for each release by the release steps; ordinary development never changes it.
+
+// User-visible version (CFBundleShortVersionString), MAJOR.MINOR.PATCH.
+MARKETING_VERSION = 2.0.0
+// Build number (CFBundleVersion). Never shown anywhere; release builds get theirs from Macloving.
+CURRENT_PROJECT_VERSION = 1
+
+// Sparkle: MaclovingKit sets the feed (https://macloving.app/api/v1/apps/signalwise/appcast.xml), so there is
+// no SUFeedURL. The EdDSA public key (SUPublicEDKey) is in project.yml; its private key is in the login
+// keychain under the account "signalwise" (generate_keys --account signalwise). Never change it once shipped.

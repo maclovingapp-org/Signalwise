@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "frames": [
+    {
+      "connection": {
+        "band": "5",
+        "channel": 40,
+        "generation": 6,
+        "interfaceName": "en0",
+        "isAssociated": true,
+        "isPoweredOn": true,
+        "noise": -95,
+        "rssi": -55,
+        "security": "wpa3Personal",
+        "supportsSixGHz": true,
+        "transmitRate": 206,
+        "width": 20
+      },
+      "namesRevealed": false,
+      "observations": [
+        {
+          "band": "2.4",
+          "beaconInterval": 100,
+          "channel": 4,
+          "isIBSS": false,
+          "rssi": -79,
+          "width": 40
+        },
+        {
+          "band": "2.4",
+          "beaconInterval": 100,
+          "channel": 11,
+          "isIBSS": false,
+          "rssi": -74,
+          "width": 40
+        },
+        {
+          "band": "2.4",
+          "beaconInterval": 100,
+          "channel": 11,
+          "isIBSS": false,
+          "rssi": -81,
+          "width": 40
+        },
+        {
+          "band": "2.4",
+          "beaconInterval": 100,
+          "channel": 5,
+          "isIBSS": false,
+          "rssi": -49,
+          "width": 40
+        },
+        {
+          "band": "5",
+          "beaconInterval": 100,
+          "channel": 153,
+          "isIBSS": false,
+          "rssi": -80,
+          "width": 80
+        },
+        {
+          "band": "2.4",
+          "beaconInterval": 25,
+          "channel": 1,
+          "isIBSS": false,
+          "rssi": -79,
+          "width": 20
+        },
+        {
+          "band": "5",
+          "beaconInterval": 100,
+          "channel": 153,
+          "isIBSS": false,
+          "rssi": -80,
+          "width": 80
+        },
+        {
+          "band": "2.4",
+          "beaconInterval": 100,
+          "channel": 6,
+          "isIBSS": false,
+          "rssi": -69,
+          "width": 20
+        },
+        {
+          "band": "5",
+          "beaconInterval": 100,
+          "channel": 161,
+          "isIBSS": false,
+          "rssi": -87,
+          "width": 40
+        }
+      ],
+      "offset": 0
+    }
+  ],
+  "name": "Recorded on this Mac, Location off",
+  "recordedAt": "2026-11-13T21:16:00Z",
+  "source": "Recorded on a Mac with CoreWLAN.",
+  "summary": "A real scan recorded on the development Mac on 13 Nov 2026 without Location permission: 9 networks, channels and signal only."
+}

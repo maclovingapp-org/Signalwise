@@ -1,0 +1,147 @@
+# Signalwise: XcodeGen is the source of truth. Run `xcodegen generate` after editing; commit the .xcodeproj.
+name: Signalwise
+options:
+  bundleIdPrefix: com.macloving
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+  defaultConfig: Debug
+configFiles:
+  Debug: Config/Signalwise.xcconfig
+  Release: Config/Signalwise.xcconfig
+packages:
+  SignalwiseCore:
+    path: Packages/SignalwiseCore
+  # Shared Macloving kit: About, onboarding, updates.
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    ARCHS: arm64
+    ENABLE_HARDENED_RUNTIME: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    # Local builds sign with the stable Apple Development identity so macOS keeps the Location grant.
+    CODE_SIGN_IDENTITY: Apple Development
+targets:
+  Signalwise:
+    type: application
+    platform: macOS
+    sources:
+      - path: Signalwise
+        excludes:
+          - "Resources/Info.plist"
+          - "Resources/Signalwise.entitlements"
+    dependencies:
+      - package: SignalwiseCore
+      - package: MaclovingKit
+        product: MaclovingKit
+      - package: MaclovingKit
+        product: MaclovingOnboarding
+    info:
+      path: Signalwise/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Signalwise
+        CFBundleName: Signalwise
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        LSMinimumSystemVersion: "26.0"
+        NSHumanReadableCopyright: "© 2026 Macloving, a Space Cherries LLC product. All rights reserved."
+        # macOS only reveals Wi-Fi names, addresses and beacons to apps with Location access.
+        NSLocationUsageDescription: "macOS shows Wi-Fi network names and access point details only to apps with Location access. Signalwise never reads, stores or sends your location."
+        NSLocationWhenInUseUsageDescription: "macOS shows Wi-Fi network names and access point details only to apps with Location access. Signalwise never reads, stores or sends your location."
+        # Sparkle hands updates to its installer from inside the sandbox.
+        SUEnableInstallerLauncherService: true
+        # Check for updates without Sparkle's first-launch prompt, like the other Macloving apps.
+        SUEnableAutomaticChecks: true
+        # Sparkle EdDSA public key; the private key is in the login keychain (generate_keys --account signalwise).
+        SUPublicEDKey: "1hefJbD4PqDKMoMiUvC+95ql1o+nYfDhElTTnpmhaGs="
+    entitlements:
+      path: Signalwise/Resources/Signalwise.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        # Location: required by macOS for network names. Signalwise never requests a position.
+        com.apple.security.personal-information.location: true
+        # CSV export through the save panel.
+        com.apple.security.files.user-selected.read-write: true
+        # Network: MaclovingKit only (update feed, Report a Problem). Signalwise itself connects nowhere.
+        com.apple.security.network.client: true
+        com.apple.security.temporary-exception.mach-lookup.global-name:
+          - $(PRODUCT_BUNDLE_IDENTIFIER)-spks
+          - $(PRODUCT_BUNDLE_IDENTIFIER)-spki
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.signalwise
+        PRODUCT_NAME: Signalwise
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        ENABLE_APP_SANDBOX: YES
+        GENERATE_INFOPLIST_FILE: NO
+        LD_RUNPATH_SEARCH_PATHS: ["@executable_path/../Frameworks"]
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+        Release:
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
+          SWIFT_COMPILATION_MODE: wholemodule
+          DEPLOYMENT_POSTPROCESSING: YES
+          # No debugger-attach entitlement in installed builds.
+          CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    postBuildScripts:
+      # The recorded fixtures ship in Debug builds only (fixture mode); Release never contains them.
+      - name: Copy fixtures (Debug only)
+        basedOnDependencyAnalysis: false
+        showEnvVarsInLog: false
+        shell: /bin/bash
+        script: |
+          set -euo pipefail
+          DEST="${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fixtures"
+          rm -rf "$DEST"
+          if [ "${CONFIGURATION}" = "Debug" ]; then
+            mkdir -p "$DEST"
+            cp "${SRCROOT}/Fixtures/"*.json "$DEST/"
+          fi
+  SignalwiseTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: SignalwiseTests
+    dependencies:
+      - target: Signalwise
+      - package: SignalwiseCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.signalwise.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Signalwise.app/Contents/MacOS/Signalwise
+        BUNDLE_LOADER: $(TEST_HOST)
+schemes:
+  Signalwise:
+    build:
+      targets:
+        Signalwise: all
+        SignalwiseTests: [test]
+      # Sparkle and the Swift back-deployment libraries ship Universal; Signalwise is arm64 only.
+      postActions:
+        - name: Thin embedded frameworks to arm64
+          script: '"$SRCROOT/script/thin-frameworks.sh"'
+          settingsTarget: Signalwise
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - SignalwiseTests
+    profile:
+      config: Release
+    archive:
+      config: Release

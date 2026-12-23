@@ -1,0 +1,658 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		173B5C2DACCFF8832F7D4C5D /* DebugSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62923D006F84992907836B37 /* DebugSupport.swift */; };
+		18D3A8A78F47574AD7366CCA /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6CC8EE217D1930BCAF2FB15 /* DesignSystem.swift */; };
+		2B51714AD1D3FFDFEFD68256 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2179B46990135B3DFF433D /* MainWindow.swift */; };
+		3429754E1C995E2E57CD7779 /* LocationAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C40E1945D6CB64ED686AEDF /* LocationAccess.swift */; };
+		4BBC00A4557EA2BC0D7C60D0 /* MaclovingOnboarding in Frameworks */ = {isa = PBXBuildFile; productRef = 42AAD58C2A74EF5850F957EE /* MaclovingOnboarding */; };
+		533FABF2DE20F0BD00427157 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D339F54D58DDBC446E330CC /* SettingsView.swift */; };
+		60C38F58E6E6C575EDFDBC5E /* SignalGraph.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D48513FCA6E8688BC2DEBF7 /* SignalGraph.swift */; };
+		633D45AFF8868F499C382036 /* NetworkTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = BADE5B8E2613A150698BDC2C /* NetworkTable.swift */; };
+		74458EE58D66DA1BDCE63454 /* ChannelChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CC686BAC9907A5A83F50E2 /* ChannelChart.swift */; };
+		75DAC2E0BB89AF317782032F /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = 193CB23DEA59B6367BEFB261 /* Format.swift */; };
+		7870375CD5F07178D8F654FE /* MaclovingKit in Frameworks */ = {isa = PBXBuildFile; productRef = 526B5931FD154D0B79CD5BF0 /* MaclovingKit */; };
+		7BB0C74367186DB186252854 /* SignalwiseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 13B3F9A270AFA1CCD3C65B9B /* SignalwiseCore */; };
+		8143268A43D264A4BFB7D0A6 /* Instruments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DE5A51DA6DE0A990E6EC35 /* Instruments.swift */; };
+		81A5248108E122281DAB8989 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36838DED76C2DFACAEF7216 /* Onboarding.swift */; };
+		8F22D9996F6721BD40B38793 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FB49654D9186A266DD48B2 /* Components.swift */; };
+		96D918DEB7D800AC1ADB7867 /* ChannelPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DDB0997C0ED4894A29669BD /* ChannelPlanView.swift */; };
+		97C8FFDCFF6D3CD6B2BE8A76 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD918BB90EACB2CA431E5F15 /* AppModel.swift */; };
+		AA77E782903462AF55C47502 /* ScanSources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 307D3F7472F91C5134374C8C /* ScanSources.swift */; };
+		AAA9043E049E2FB9C13CDE91 /* SidePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CBC818EA29DE1C74328811D /* SidePanel.swift */; };
+		BC32927E8ADD975E082629D8 /* SignalwiseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 78E2CEFCA76BC93FA73D6547 /* SignalwiseCore */; };
+		C508FD085F95C4298798BFC2 /* Glyphs.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76B6006E96F8E0B5E579219 /* Glyphs.swift */; };
+		D1D00D36D747E1185D176BD4 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 5401DE4359EF24673839ADEF /* AppIcon.icon */; };
+		D75396046798848D4B199E76 /* Inspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B86530BF91AA4F650F37A58 /* Inspector.swift */; };
+		D806CEAE761C8DC510D2F54C /* SignalwiseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4997C37420B10B37A5DB53 /* SignalwiseApp.swift */; };
+		E64AA84557E5838BD3D57B94 /* AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD22E16A952BB8B5A25C6E35 /* AppTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		139440F8009AA7395D1BB72D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C30E92DF77836DC171C38C49 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29ED13FFC4D8C50003735FDC;
+			remoteInfo = Signalwise;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		193CB23DEA59B6367BEFB261 /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
+		307D3F7472F91C5134374C8C /* ScanSources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanSources.swift; sourceTree = "<group>"; };
+		3EFFA892DD8D8AFA36296FC8 /* SignalwiseCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SignalwiseCore; path = Packages/SignalwiseCore; sourceTree = SOURCE_ROOT; };
+		52DE5A51DA6DE0A990E6EC35 /* Instruments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Instruments.swift; sourceTree = "<group>"; };
+		5401DE4359EF24673839ADEF /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		62923D006F84992907836B37 /* DebugSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSupport.swift; sourceTree = "<group>"; };
+		7A2179B46990135B3DFF433D /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		7D48513FCA6E8688BC2DEBF7 /* SignalGraph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalGraph.swift; sourceTree = "<group>"; };
+		7DDB0997C0ED4894A29669BD /* ChannelPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelPlanView.swift; sourceTree = "<group>"; };
+		8B4997C37420B10B37A5DB53 /* SignalwiseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalwiseApp.swift; sourceTree = "<group>"; };
+		8B9C24DCDA3E05322228DADE /* Signalwise.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signalwise.xcconfig; sourceTree = "<group>"; };
+		8CBC818EA29DE1C74328811D /* SidePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidePanel.swift; sourceTree = "<group>"; };
+		8D339F54D58DDBC446E330CC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9B86530BF91AA4F650F37A58 /* Inspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inspector.swift; sourceTree = "<group>"; };
+		9C40E1945D6CB64ED686AEDF /* LocationAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationAccess.swift; sourceTree = "<group>"; };
+		A2CC686BAC9907A5A83F50E2 /* ChannelChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelChart.swift; sourceTree = "<group>"; };
+		A36838DED76C2DFACAEF7216 /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		A6CC8EE217D1930BCAF2FB15 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		BADE5B8E2613A150698BDC2C /* NetworkTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkTable.swift; sourceTree = "<group>"; };
+		CA51AA0199F54D109C387A3F /* SignalwiseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SignalwiseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC1F145388C394F6E5F37C96 /* Signalwise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Signalwise.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E76B6006E96F8E0B5E579219 /* Glyphs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glyphs.swift; sourceTree = "<group>"; };
+		F4FB49654D9186A266DD48B2 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FD22E16A952BB8B5A25C6E35 /* AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTests.swift; sourceTree = "<group>"; };
+		FD918BB90EACB2CA431E5F15 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		04FA4C98EFDF939B8EC7A1E4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BB0C74367186DB186252854 /* SignalwiseCore in Frameworks */,
+				7870375CD5F07178D8F654FE /* MaclovingKit in Frameworks */,
+				4BBC00A4557EA2BC0D7C60D0 /* MaclovingOnboarding in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D76351897684CF9BF5ABC54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC32927E8ADD975E082629D8 /* SignalwiseCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0172E5CFEFEA351F851556DF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2CC686BAC9907A5A83F50E2 /* ChannelChart.swift */,
+				7DDB0997C0ED4894A29669BD /* ChannelPlanView.swift */,
+				193CB23DEA59B6367BEFB261 /* Format.swift */,
+				9B86530BF91AA4F650F37A58 /* Inspector.swift */,
+				7A2179B46990135B3DFF433D /* MainWindow.swift */,
+				BADE5B8E2613A150698BDC2C /* NetworkTable.swift */,
+				A36838DED76C2DFACAEF7216 /* Onboarding.swift */,
+				8D339F54D58DDBC446E330CC /* SettingsView.swift */,
+				8CBC818EA29DE1C74328811D /* SidePanel.swift */,
+				7D48513FCA6E8688BC2DEBF7 /* SignalGraph.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		096324F0D7D83A47BC0E309D = {
+			isa = PBXGroup;
+			children = (
+				B695A6EB5C9CC5516CD4B910 /* Config */,
+				F92F4B89405C07B0B3163CDF /* Packages */,
+				5D65EA598DAD1D11BCBCAA61 /* Signalwise */,
+				B37F031528D37AAC3CABD20E /* SignalwiseTests */,
+				0AE05F9823B7D64BCDCB8A51 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0AE05F9823B7D64BCDCB8A51 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC1F145388C394F6E5F37C96 /* Signalwise.app */,
+				CA51AA0199F54D109C387A3F /* SignalwiseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4C90EF6613728BB67E49AF00 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9C40E1945D6CB64ED686AEDF /* LocationAccess.swift */,
+				307D3F7472F91C5134374C8C /* ScanSources.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		5D65EA598DAD1D11BCBCAA61 /* Signalwise */ = {
+			isa = PBXGroup;
+			children = (
+				DBCDC8321AD6B42C4F5DA450 /* App */,
+				E709E434A223CFEDC022F7B3 /* Design */,
+				6A8B354D309D843E7546BC7A /* Resources */,
+				4C90EF6613728BB67E49AF00 /* Services */,
+				0172E5CFEFEA351F851556DF /* Views */,
+			);
+			path = Signalwise;
+			sourceTree = "<group>";
+		};
+		6A8B354D309D843E7546BC7A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5401DE4359EF24673839ADEF /* AppIcon.icon */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B37F031528D37AAC3CABD20E /* SignalwiseTests */ = {
+			isa = PBXGroup;
+			children = (
+				FD22E16A952BB8B5A25C6E35 /* AppTests.swift */,
+			);
+			path = SignalwiseTests;
+			sourceTree = "<group>";
+		};
+		B695A6EB5C9CC5516CD4B910 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				8B9C24DCDA3E05322228DADE /* Signalwise.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		DBCDC8321AD6B42C4F5DA450 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				FD918BB90EACB2CA431E5F15 /* AppModel.swift */,
+				62923D006F84992907836B37 /* DebugSupport.swift */,
+				8B4997C37420B10B37A5DB53 /* SignalwiseApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E709E434A223CFEDC022F7B3 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				F4FB49654D9186A266DD48B2 /* Components.swift */,
+				A6CC8EE217D1930BCAF2FB15 /* DesignSystem.swift */,
+				E76B6006E96F8E0B5E579219 /* Glyphs.swift */,
+				52DE5A51DA6DE0A990E6EC35 /* Instruments.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		F92F4B89405C07B0B3163CDF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				3EFFA892DD8D8AFA36296FC8 /* SignalwiseCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		021B8019A2A24E375C1E8088 /* SignalwiseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01633FDCF588D4394061D292 /* Build configuration list for PBXNativeTarget "SignalwiseTests" */;
+			buildPhases = (
+				187B3D40A7885048054B51B1 /* Sources */,
+				7D76351897684CF9BF5ABC54 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CB09ED8CDACB654FEF5DE9D7 /* PBXTargetDependency */,
+			);
+			name = SignalwiseTests;
+			packageProductDependencies = (
+				78E2CEFCA76BC93FA73D6547 /* SignalwiseCore */,
+			);
+			productName = SignalwiseTests;
+			productReference = CA51AA0199F54D109C387A3F /* SignalwiseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		29ED13FFC4D8C50003735FDC /* Signalwise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 516C04F21B7184A4F5FF431D /* Build configuration list for PBXNativeTarget "Signalwise" */;
+			buildPhases = (
+				44C484731D5CF9AD0B1CE4A2 /* Sources */,
+				26F25DD42E9A30202C6F0F62 /* Resources */,
+				04FA4C98EFDF939B8EC7A1E4 /* Frameworks */,
+				F6D6D4EC53C51F710F205D48 /* Copy fixtures (Debug only) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Signalwise;
+			packageProductDependencies = (
+				13B3F9A270AFA1CCD3C65B9B /* SignalwiseCore */,
+				526B5931FD154D0B79CD5BF0 /* MaclovingKit */,
+				42AAD58C2A74EF5850F957EE /* MaclovingOnboarding */,
+			);
+			productName = Signalwise;
+			productReference = DC1F145388C394F6E5F37C96 /* Signalwise.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C30E92DF77836DC171C38C49 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					021B8019A2A24E375C1E8088 = {
+						ProvisioningStyle = Automatic;
+					};
+					29ED13FFC4D8C50003735FDC = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EF3CD6B3271B833FB5A05DE2 /* Build configuration list for PBXProject "Signalwise" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 096324F0D7D83A47BC0E309D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4EA6979A727353809A19CB55 /* XCRemoteSwiftPackageReference "MaclovingKit" */,
+				2791F027C507792C47886805 /* XCLocalSwiftPackageReference "Packages/SignalwiseCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0AE05F9823B7D64BCDCB8A51 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				29ED13FFC4D8C50003735FDC /* Signalwise */,
+				021B8019A2A24E375C1E8088 /* SignalwiseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		26F25DD42E9A30202C6F0F62 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1D00D36D747E1185D176BD4 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F6D6D4EC53C51F710F205D48 /* Copy fixtures (Debug only) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy fixtures (Debug only)";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "set -euo pipefail\nDEST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fixtures\"\nrm -rf \"$DEST\"\nif [ \"${CONFIGURATION}\" = \"Debug\" ]; then\n  mkdir -p \"$DEST\"\n  cp \"${SRCROOT}/Fixtures/\"*.json \"$DEST/\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		187B3D40A7885048054B51B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E64AA84557E5838BD3D57B94 /* AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44C484731D5CF9AD0B1CE4A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97C8FFDCFF6D3CD6B2BE8A76 /* AppModel.swift in Sources */,
+				74458EE58D66DA1BDCE63454 /* ChannelChart.swift in Sources */,
+				96D918DEB7D800AC1ADB7867 /* ChannelPlanView.swift in Sources */,
+				8F22D9996F6721BD40B38793 /* Components.swift in Sources */,
+				173B5C2DACCFF8832F7D4C5D /* DebugSupport.swift in Sources */,
+				18D3A8A78F47574AD7366CCA /* DesignSystem.swift in Sources */,
+				75DAC2E0BB89AF317782032F /* Format.swift in Sources */,
+				C508FD085F95C4298798BFC2 /* Glyphs.swift in Sources */,
+				D75396046798848D4B199E76 /* Inspector.swift in Sources */,
+				8143268A43D264A4BFB7D0A6 /* Instruments.swift in Sources */,
+				3429754E1C995E2E57CD7779 /* LocationAccess.swift in Sources */,
+				2B51714AD1D3FFDFEFD68256 /* MainWindow.swift in Sources */,
+				633D45AFF8868F499C382036 /* NetworkTable.swift in Sources */,
+				81A5248108E122281DAB8989 /* Onboarding.swift in Sources */,
+				AA77E782903462AF55C47502 /* ScanSources.swift in Sources */,
+				533FABF2DE20F0BD00427157 /* SettingsView.swift in Sources */,
+				AAA9043E049E2FB9C13CDE91 /* SidePanel.swift in Sources */,
+				60C38F58E6E6C575EDFDBC5E /* SignalGraph.swift in Sources */,
+				D806CEAE761C8DC510D2F54C /* SignalwiseApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CB09ED8CDACB654FEF5DE9D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29ED13FFC4D8C50003735FDC /* Signalwise */;
+			targetProxy = 139440F8009AA7395D1BB72D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4B4D37EFB154752F246084BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Signalwise/Resources/Signalwise.entitlements;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Signalwise/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.signalwise;
+				PRODUCT_NAME = Signalwise;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		598681E625E5B1A2C946361F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8B9C24DCDA3E05322228DADE /* Signalwise.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		71064D90D68CFB5C27FF2EBD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.signalwise.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Signalwise.app/Contents/MacOS/Signalwise";
+			};
+			name = Debug;
+		};
+		98A103420C676B1C8DDAC81B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.signalwise.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Signalwise.app/Contents/MacOS/Signalwise";
+			};
+			name = Release;
+		};
+		AD31EBF2CE00094D04045D71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8B9C24DCDA3E05322228DADE /* Signalwise.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		ED225D81E4E7925B459649A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Signalwise/Resources/Signalwise.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Signalwise/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.signalwise;
+				PRODUCT_NAME = Signalwise;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01633FDCF588D4394061D292 /* Build configuration list for PBXNativeTarget "SignalwiseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71064D90D68CFB5C27FF2EBD /* Debug */,
+				98A103420C676B1C8DDAC81B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		516C04F21B7184A4F5FF431D /* Build configuration list for PBXNativeTarget "Signalwise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED225D81E4E7925B459649A3 /* Debug */,
+				4B4D37EFB154752F246084BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EF3CD6B3271B833FB5A05DE2 /* Build configuration list for PBXProject "Signalwise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				598681E625E5B1A2C946361F /* Debug */,
+				AD31EBF2CE00094D04045D71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2791F027C507792C47886805 /* XCLocalSwiftPackageReference "Packages/SignalwiseCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SignalwiseCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4EA6979A727353809A19CB55 /* XCRemoteSwiftPackageReference "MaclovingKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		13B3F9A270AFA1CCD3C65B9B /* SignalwiseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SignalwiseCore;
+		};
+		42AAD58C2A74EF5850F957EE /* MaclovingOnboarding */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4EA6979A727353809A19CB55 /* XCRemoteSwiftPackageReference "MaclovingKit" */;
+			productName = MaclovingOnboarding;
+		};
+		526B5931FD154D0B79CD5BF0 /* MaclovingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4EA6979A727353809A19CB55 /* XCRemoteSwiftPackageReference "MaclovingKit" */;
+			productName = MaclovingKit;
+		};
+		78E2CEFCA76BC93FA73D6547 /* SignalwiseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SignalwiseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C30E92DF77836DC171C38C49 /* Project object */;
+}
