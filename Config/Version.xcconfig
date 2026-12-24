@@ -1,7 +1,7 @@
 // Signalwise version. Set for each release by the release steps; ordinary development never changes it.
 
 // User-visible version (CFBundleShortVersionString), MAJOR.MINOR.PATCH.
-MARKETING_VERSION = 2.0.0
+MARKETING_VERSION = 2.0.1
 // Build number (CFBundleVersion). Never shown anywhere; release builds get theirs from Macloving.
 CURRENT_PROJECT_VERSION = 1
 

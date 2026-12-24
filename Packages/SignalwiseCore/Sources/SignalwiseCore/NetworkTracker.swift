@@ -6,6 +6,9 @@ import Foundation
 public struct NetworkTracker: Sendable {
     public var retention: TimeInterval
     public let paletteSize: Int
+    /// The most networks kept. Real places stay far below it; a transmitter that invents a new network in every
+    /// beacon would otherwise fill the list without end.
+    public static let maximumNetworks = 1_000
     public private(set) var records: [String: NetworkRecord] = [:]
     public private(set) var lastScan: Date?
     public private(set) var connection: ConnectionInfo?
@@ -103,7 +106,20 @@ public struct NetworkTracker: Sendable {
             let best = records.values
                 .filter { seen.contains($0.id) && $0.band == placement.band && $0.placement.primary == placement.primary }
                 .min { abs($0.rssi - connection.rssi) < abs($1.rssi - connection.rssi) }
-            if let best { records[best.id]!.isCurrent = true }
+            if let best {
+                for id in records.keys where records[id]!.isCurrent { records[id]!.isCurrent = false }
+                records[best.id]!.isCurrent = true
+            }
+        }
+        // Over the limit, networks known the longest stay, so made-up ones can't push out the real ones.
+        if records.count > Self.maximumNetworks {
+            let kept = records.values.sorted {
+                if $0.isCurrent != $1.isCurrent { return $0.isCurrent }
+                if $0.firstSeen != $1.firstSeen { return $0.firstSeen < $1.firstSeen }
+                return ($0.rssi, $1.id) > ($1.rssi, $0.id)
+            }.prefix(Self.maximumNetworks)
+            records = Dictionary(uniqueKeysWithValues: kept.map { ($0.id, $0) })
+            seen.formIntersection(records.keys)
         }
         return seen
     }

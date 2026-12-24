@@ -31,10 +31,13 @@ enum DebugSupport {
         #endif
     }
 
+    /// Hosting unit tests: no window, so no scans of the real Wi-Fi and no onboarding.
+    static let isHostingTests = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
+
     /// Screenshot runs don't open the main window (they render it offscreen instead).
     static var suppressesMainWindow: Bool {
         #if DEBUG
-        ProcessInfo.processInfo.arguments.contains("-snapshots")
+        isHostingTests || ProcessInfo.processInfo.arguments.contains("-snapshots")
         #else
         false
         #endif
@@ -43,7 +46,7 @@ enum DebugSupport {
     /// Screenshot runs don't show onboarding on launch.
     static var suppressesOnboarding: Bool {
         #if DEBUG
-        ProcessInfo.processInfo.arguments.contains("-snapshots") || ProcessInfo.processInfo.arguments.contains("-skipOnboarding")
+        isHostingTests || ProcessInfo.processInfo.arguments.contains("-snapshots") || ProcessInfo.processInfo.arguments.contains("-skipOnboarding")
         #else
         false
         #endif

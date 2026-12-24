@@ -36,9 +36,24 @@ public struct NetworkRecord: Identifiable, Sendable, Hashable {
 
     /// What to call the network in the table and chart.
     public var displayName: String {
-        if let name, !name.isEmpty { return name }
+        if let name, !name.isEmpty { return Self.printable(name) }
         if isHidden { return "Hidden network" }
         return namesRevealed ? "No name" : "Name hidden"
+    }
+
+    /// A name as one line of plain text. Line breaks, control characters and the marks that reverse text are
+    /// shown as "\u{FFFD}", so a name can't pass for something else or break the layout.
+    static func printable(_ name: String) -> String {
+        func isUnsafe(_ scalar: Unicode.Scalar) -> Bool {
+            switch scalar.value {
+            case 0x202A...0x202E, 0x2066...0x2069, 0x2028, 0x2029: true
+            default: scalar.properties.generalCategory == .control
+            }
+        }
+        guard name.unicodeScalars.contains(where: isUnsafe) else { return name }
+        var result = String.UnicodeScalarView()
+        for scalar in name.unicodeScalars { result.append(isUnsafe(scalar) ? "\u{FFFD}" : scalar) }
+        return String(result)
     }
 
     public var signalQuality: SignalQuality { SignalQuality(rssi: rssi) }

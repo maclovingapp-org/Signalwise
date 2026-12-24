@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.1 — 2026-12-24
+
+- A nearby network can no longer use its name to slip formulas into an exported or copied table.
+- A flood of fake networks no longer slows Signalwise down.
+- Hidden control characters in network names are replaced on screen.
+- Only one network is marked as yours.
+
 ## 2.0.0 — 2026-12-19
 
 - A new look: a dark dashboard with a live signal gauge, clearer charts and a new green icon.

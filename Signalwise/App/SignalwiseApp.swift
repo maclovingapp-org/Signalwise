@@ -50,7 +50,11 @@ struct SignalwiseApp: App {
         }
         .windowResizability(.contentSize)
 
-        MenuBarExtra(isInserted: Binding(get: { model.showMenuBar }, set: { model.showMenuBar = $0 })) {
+        MenuBarExtra(isInserted: Binding(
+            get: { model.showMenuBar },
+            // MenuBarExtra writes this back on every update; writing an unchanged value would redraw the app again.
+            set: { if model.showMenuBar != $0 { model.showMenuBar = $0 } }
+        )) {
             MenuBarReadout(model: model)
                 .environment(\.textScale, 1)
         } label: {

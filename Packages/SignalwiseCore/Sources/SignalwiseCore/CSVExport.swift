@@ -42,10 +42,12 @@ public enum CSVExport {
     /// "=", "+", "-" or "@") gets a leading apostrophe so it stays text.
     static func field(_ value: String) -> String {
         var value = value
-        if let first = value.first, "=+-@\t\r".contains(first), Double(value) == nil {
+        // Scalars, not characters: "\r\n" is one Character that equals neither "\r" nor "\n", and network names
+        // come from whoever runs the access point.
+        if let first = value.unicodeScalars.first, "=+-@\t\r\n".unicodeScalars.contains(first), Double(value) == nil {
             value = "'" + value
         }
-        if value.contains(where: { $0 == "," || $0 == "\"" || $0 == "\n" || $0 == "\r" }) {
+        if value.unicodeScalars.contains(where: { ",\"\n\r".unicodeScalars.contains($0) }) {
             return "\"" + value.replacingOccurrences(of: "\"", with: "\"\"") + "\""
         }
         return value
